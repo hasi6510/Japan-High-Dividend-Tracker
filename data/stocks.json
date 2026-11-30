@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 21:04",
-  "updated_at_iso": "2026-11-30T21:04:24.770369+09:00",
+  "updated_at": "2026-12-01 06:55",
+  "updated_at_iso": "2026-12-01T06:55:05.495930+09:00",
   "market": {
-    "vix": 23.6,
+    "vix": 21.96,
     "nikkei_vi": null,
-    "nikkei225": 60071.0,
-    "nikkei225_change_pct": 2.32
+    "nikkei225": 58711.0,
+    "nikkei225_change_pct": null
   },
   "stocks": [
     {
@@ -621,16 +621,16 @@
       ],
       "annual_div_per_share": 48.0,
       "annual_div_source": "yahoo",
-      "per": 13.4,
+      "per": 13.6,
       "pbr": 3.84,
       "ma25": 1199.0,
       "ma75": 1182.5,
       "deviation_ma25": -3.17,
-      "score": 26.0,
+      "score": 25.9,
       "score_detail": {
         "yield": 10,
         "pbr": 0,
-        "per": 8.3,
+        "per": 8.2,
         "deviation": 7.7
       },
       "error": null
