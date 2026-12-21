@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-18 22:13",
-  "updated_at_iso": "2026-12-18T22:13:09.418348+09:00",
+  "updated_at": "2026-12-21 18:26",
+  "updated_at_iso": "2026-12-21T18:26:42.283437+09:00",
   "market": {
-    "vix": 20.74,
+    "vix": 17.67,
     "nikkei_vi": null,
-    "nikkei225": 60482.0,
-    "nikkei225_change_pct": 1.2
+    "nikkei225": 61439.0,
+    "nikkei225_change_pct": 1.58
   },
   "stocks": [
     {
       "code": "1343",
       "name": "NF J-REITインデックスファンド",
-      "price": 1836.0,
+      "price": 1831.5,
       "div_yield": 5.32,
       "div_months": [
         2,
@@ -23,23 +23,23 @@
       "annual_div_source": "ttm",
       "per": 19.2,
       "pbr": null,
-      "ma25": 1787.1,
-      "ma75": 1810.2,
-      "deviation_ma25": 2.73,
-      "score": 21.2,
+      "ma25": 1788.7,
+      "ma75": 1809.1,
+      "deviation_ma25": 2.39,
+      "score": 21.3,
       "score_detail": {
         "yield": 10,
         "pbr": 0,
         "per": 5.4,
-        "deviation": 5.8
+        "deviation": 5.9
       },
       "error": null
     },
     {
       "code": "1928",
       "name": "積水ハウス",
-      "price": 3208.0,
-      "div_yield": 4.58,
+      "price": 3204.0,
+      "div_yield": 4.55,
       "div_months": [
         1,
         7
@@ -48,47 +48,47 @@
       "annual_div_source": "yahoo",
       "per": 8.4,
       "pbr": 0.95,
-      "ma25": 3404.9,
-      "ma75": 3408.5,
-      "deviation_ma25": -5.78,
-      "score": 36.8,
+      "ma25": 3388.4,
+      "ma75": 3405.5,
+      "deviation_ma25": -5.44,
+      "score": 36.7,
       "score_detail": {
         "yield": 10,
         "pbr": 8.2,
         "per": 10,
-        "deviation": 8.6
+        "deviation": 8.5
       },
       "error": null
     },
     {
       "code": "2003",
       "name": "日東富士製粉",
-      "price": 1939.0,
-      "div_yield": 3.63,
+      "price": 1933.0,
+      "div_yield": 3.61,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 70.0,
       "annual_div_source": "yahoo",
-      "per": 19.9,
+      "per": 19.3,
       "pbr": 1.41,
-      "ma25": 2017.0,
-      "ma75": 1931.9,
-      "deviation_ma25": -3.87,
+      "ma25": 2008.9,
+      "ma75": 1934.0,
+      "deviation_ma25": -3.78,
       "score": 28.6,
       "score_detail": {
-        "yield": 9.1,
+        "yield": 9.0,
         "pbr": 6.4,
-        "per": 5.1,
-        "deviation": 8.0
+        "per": 5.3,
+        "deviation": 7.9
       },
       "error": null
     },
     {
       "code": "2169",
       "name": "CDS",
-      "price": 1707.0,
+      "price": 1710.0,
       "div_yield": 4.34,
       "div_months": [
         6,
@@ -99,72 +99,72 @@
       "per": 31.6,
       "pbr": 1.32,
       "ma25": 1711.6,
-      "ma75": 1727.8,
-      "deviation_ma25": -0.27,
-      "score": 23.5,
+      "ma75": 1727.7,
+      "deviation_ma25": -0.09,
+      "score": 23.4,
       "score_detail": {
         "yield": 10,
         "pbr": 6.7,
         "per": 0,
-        "deviation": 6.8
+        "deviation": 6.7
       },
       "error": null
     },
     {
       "code": "3076",
       "name": "あいホールディングス",
-      "price": 3285.0,
-      "div_yield": 4.27,
+      "price": 3320.0,
+      "div_yield": 4.26,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 140.0,
       "annual_div_source": "yahoo",
-      "per": 15.5,
-      "pbr": 1.5,
-      "ma25": 3258.4,
-      "ma75": 3099.7,
-      "deviation_ma25": 0.82,
-      "score": 29.6,
+      "per": 15.7,
+      "pbr": 1.52,
+      "ma25": 3265.6,
+      "ma75": 3104.0,
+      "deviation_ma25": 1.67,
+      "score": 29.2,
       "score_detail": {
         "yield": 10,
-        "pbr": 6.0,
+        "pbr": 5.9,
         "per": 7.2,
-        "deviation": 6.4
+        "deviation": 6.1
       },
       "error": null
     },
     {
       "code": "3231",
       "name": "野村不動産ホールディングス",
-      "price": 886.5,
-      "div_yield": 4.98,
+      "price": 896.8,
+      "div_yield": 4.96,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 44.0,
       "annual_div_source": "yahoo",
-      "per": 9.6,
-      "pbr": 0.93,
-      "ma25": 897.0,
-      "ma75": 887.6,
-      "deviation_ma25": -1.17,
-      "score": 35.4,
+      "per": 9.7,
+      "pbr": 0.94,
+      "ma25": 895.8,
+      "ma75": 887.3,
+      "deviation_ma25": 0.11,
+      "score": 34.8,
       "score_detail": {
         "yield": 10,
-        "pbr": 8.3,
+        "pbr": 8.2,
         "per": 10,
-        "deviation": 7.1
+        "deviation": 6.6
       },
       "error": null
     },
     {
       "code": "3333",
       "name": "あさひ",
-      "price": 1212.0,
-      "div_yield": 4.16,
+      "price": 1211.0,
+      "div_yield": 4.13,
       "div_months": [
         2,
         8
@@ -173,84 +173,84 @@
       "annual_div_source": "yahoo",
       "per": 17.2,
       "pbr": 0.76,
-      "ma25": 1249.9,
-      "ma75": 1268.0,
-      "deviation_ma25": -3.03,
-      "score": 33.1,
+      "ma25": 1247.0,
+      "ma75": 1266.5,
+      "deviation_ma25": -2.88,
+      "score": 33.0,
       "score_detail": {
         "yield": 10,
         "pbr": 9.0,
         "per": 6.4,
-        "deviation": 7.7
+        "deviation": 7.6
       },
       "error": null
     },
     {
       "code": "3817",
       "name": "SRAホールディングス",
-      "price": 5090.0,
-      "div_yield": 4.78,
+      "price": 5150.0,
+      "div_yield": 4.72,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 240.0,
       "annual_div_source": "yahoo",
-      "per": 11.6,
-      "pbr": 1.78,
-      "ma25": 4918.2,
-      "ma75": 4787.6,
-      "deviation_ma25": 3.49,
-      "score": 29.6,
+      "per": 11.8,
+      "pbr": 1.8,
+      "ma25": 4934.4,
+      "ma75": 4791.0,
+      "deviation_ma25": 4.37,
+      "score": 29.1,
       "score_detail": {
         "yield": 10,
-        "pbr": 4.9,
-        "per": 9.2,
-        "deviation": 5.5
+        "pbr": 4.8,
+        "per": 9.1,
+        "deviation": 5.2
       },
       "error": null
     },
     {
       "code": "4008",
       "name": "住友精化",
-      "price": 1397.0,
-      "div_yield": 4.23,
+      "price": 1403.0,
+      "div_yield": 4.22,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 59.0,
       "annual_div_source": "yahoo",
-      "per": 11.2,
-      "pbr": 0.84,
-      "ma25": 1347.5,
-      "ma75": 1422.8,
-      "deviation_ma25": 3.67,
+      "per": 11.0,
+      "pbr": 0.85,
+      "ma25": 1349.3,
+      "ma75": 1421.4,
+      "deviation_ma25": 3.98,
       "score": 33.4,
       "score_detail": {
         "yield": 10,
         "pbr": 8.6,
-        "per": 9.4,
-        "deviation": 5.4
+        "per": 9.5,
+        "deviation": 5.3
       },
       "error": null
     },
     {
       "code": "4540",
       "name": "ツムラ",
-      "price": 3977.0,
-      "div_yield": 3.96,
+      "price": 3984.0,
+      "div_yield": 3.97,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 158.0,
       "annual_div_source": "yahoo",
-      "per": 9.3,
+      "per": 9.4,
       "pbr": 0.87,
-      "ma25": 3971.6,
-      "ma75": 3827.1,
-      "deviation_ma25": 0.14,
+      "ma25": 3973.2,
+      "ma75": 3830.8,
+      "deviation_ma25": 0.27,
       "score": 35.0,
       "score_detail": {
         "yield": 9.9,
@@ -263,58 +263,58 @@
     {
       "code": "4641",
       "name": "アルプス技研",
-      "price": 888.0,
-      "div_yield": 4.33,
+      "price": 895.0,
+      "div_yield": 4.32,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 38.3,
       "annual_div_source": "yahoo",
-      "per": 13.5,
-      "pbr": 2.49,
-      "ma25": 879.5,
-      "ma75": 878.7,
-      "deviation_ma25": 0.96,
-      "score": 26.5,
+      "per": 13.6,
+      "pbr": 2.51,
+      "ma25": 880.0,
+      "ma75": 878.9,
+      "deviation_ma25": 1.7,
+      "score": 26.3,
       "score_detail": {
         "yield": 10,
         "pbr": 2.0,
         "per": 8.2,
-        "deviation": 6.3
+        "deviation": 6.1
       },
       "error": null
     },
     {
       "code": "5388",
       "name": "クニミネ工業",
-      "price": 1257.0,
-      "div_yield": 3.97,
+      "price": 1251.0,
+      "div_yield": 3.98,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 50.0,
       "annual_div_source": "yahoo",
-      "per": 10.2,
-      "pbr": 0.68,
-      "ma25": 1241.7,
-      "ma75": 1303.0,
-      "deviation_ma25": 1.23,
-      "score": 35.4,
+      "per": 10.1,
+      "pbr": 0.67,
+      "ma25": 1240.6,
+      "ma75": 1301.6,
+      "deviation_ma25": 0.84,
+      "score": 35.5,
       "score_detail": {
         "yield": 9.9,
         "pbr": 9.3,
         "per": 9.9,
-        "deviation": 6.3
+        "deviation": 6.4
       },
       "error": null
     },
     {
       "code": "6785",
       "name": "鈴木",
-      "price": 3180.0,
-      "div_yield": 3.31,
+      "price": 3190.0,
+      "div_yield": 3.3,
       "div_months": [
         6,
         12
@@ -322,14 +322,14 @@
       "annual_div_per_share": 105.0,
       "annual_div_source": "yahoo",
       "per": 11.4,
-      "pbr": 1.28,
-      "ma25": 2990.0,
-      "ma75": 3124.5,
-      "deviation_ma25": 6.35,
-      "score": 29.0,
+      "pbr": 1.29,
+      "ma25": 2998.1,
+      "ma75": 3128.1,
+      "deviation_ma25": 6.4,
+      "score": 28.8,
       "score_detail": {
-        "yield": 8.3,
-        "pbr": 6.9,
+        "yield": 8.2,
+        "pbr": 6.8,
         "per": 9.3,
         "deviation": 4.5
       },
@@ -338,8 +338,8 @@
     {
       "code": "7723",
       "name": "愛知時計電機",
-      "price": 2796.0,
-      "div_yield": 4.33,
+      "price": 2799.0,
+      "div_yield": 4.29,
       "div_months": [
         3,
         9
@@ -348,9 +348,9 @@
       "annual_div_source": "yahoo",
       "per": 11.2,
       "pbr": 0.82,
-      "ma25": 2699.2,
-      "ma75": 2769.0,
-      "deviation_ma25": 3.59,
+      "ma25": 2703.0,
+      "ma75": 2768.2,
+      "deviation_ma25": 3.55,
       "score": 33.6,
       "score_detail": {
         "yield": 10,
@@ -363,7 +363,7 @@
     {
       "code": "7931",
       "name": "未来工業",
-      "price": 3420.0,
+      "price": 3475.0,
       "div_yield": 4.97,
       "div_months": [
         3,
@@ -371,17 +371,17 @@
       ],
       "annual_div_per_share": 170.0,
       "annual_div_source": "yahoo",
-      "per": 10.7,
-      "pbr": 0.98,
-      "ma25": 3395.0,
-      "ma75": 3512.5,
-      "deviation_ma25": 0.74,
-      "score": 34.2,
+      "per": 10.9,
+      "pbr": 0.99,
+      "ma25": 3398.2,
+      "ma75": 3510.2,
+      "deviation_ma25": 2.26,
+      "score": 33.5,
       "score_detail": {
         "yield": 10,
-        "pbr": 8.1,
-        "per": 9.7,
-        "deviation": 6.4
+        "pbr": 8.0,
+        "per": 9.6,
+        "deviation": 5.9
       },
       "error": null
     },
@@ -389,7 +389,7 @@
       "code": "7989",
       "name": "立川ブラインド工業",
       "price": 2500.0,
-      "div_yield": 5.63,
+      "div_yield": 5.6,
       "div_months": [
         6,
         12
@@ -398,48 +398,48 @@
       "annual_div_source": "yahoo",
       "per": 15.4,
       "pbr": 0.87,
-      "ma25": 2524.6,
-      "ma75": 2593.8,
-      "deviation_ma25": -0.97,
-      "score": 32.8,
+      "ma25": 2521.1,
+      "ma75": 2590.9,
+      "deviation_ma25": -0.84,
+      "score": 32.7,
       "score_detail": {
         "yield": 10,
         "pbr": 8.5,
         "per": 7.3,
-        "deviation": 7.0
+        "deviation": 6.9
       },
       "error": null
     },
     {
       "code": "7994",
       "name": "オカムラ",
-      "price": 2285.0,
-      "div_yield": 4.62,
+      "price": 2273.0,
+      "div_yield": 4.6,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 105.0,
       "annual_div_source": "yahoo",
-      "per": 10.0,
+      "per": 9.9,
       "pbr": 1.06,
-      "ma25": 2227.7,
-      "ma75": 2237.6,
-      "deviation_ma25": 2.57,
-      "score": 33.6,
+      "ma25": 2231.4,
+      "ma75": 2236.9,
+      "deviation_ma25": 1.86,
+      "score": 33.8,
       "score_detail": {
         "yield": 10,
         "pbr": 7.8,
         "per": 10,
-        "deviation": 5.8
+        "deviation": 6.0
       },
       "error": null
     },
     {
       "code": "8130",
       "name": "サンゲツ",
-      "price": 3290.0,
-      "div_yield": 4.74,
+      "price": 3285.0,
+      "div_yield": 4.71,
       "div_months": [
         3,
         9
@@ -448,123 +448,123 @@
       "annual_div_source": "yahoo",
       "per": 11.6,
       "pbr": 1.54,
-      "ma25": 3256.0,
-      "ma75": 3183.1,
-      "deviation_ma25": 1.04,
-      "score": 31.3,
+      "ma25": 3258.4,
+      "ma75": 3184.8,
+      "deviation_ma25": 0.82,
+      "score": 31.4,
       "score_detail": {
         "yield": 10,
         "pbr": 5.8,
         "per": 9.2,
-        "deviation": 6.3
+        "deviation": 6.4
       },
       "error": null
     },
     {
       "code": "8309",
       "name": "三井住友トラストグループ",
-      "price": 1614.5,
-      "div_yield": 3.44,
+      "price": 1624.5,
+      "div_yield": 3.38,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 54.5,
       "annual_div_source": "yahoo",
-      "per": 11.3,
-      "pbr": 1.23,
-      "ma25": 1673.7,
-      "ma75": 1695.8,
-      "deviation_ma25": -3.54,
-      "score": 32.8,
+      "per": 11.4,
+      "pbr": 1.24,
+      "ma25": 1667.2,
+      "ma75": 1693.9,
+      "deviation_ma25": -2.56,
+      "score": 32.2,
       "score_detail": {
-        "yield": 8.6,
-        "pbr": 7.1,
+        "yield": 8.4,
+        "pbr": 7.0,
         "per": 9.3,
-        "deviation": 7.8
+        "deviation": 7.5
       },
       "error": null
     },
     {
       "code": "8584",
       "name": "ジャックス",
-      "price": 3315.0,
-      "div_yield": 6.04,
+      "price": 3350.0,
+      "div_yield": 6.03,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 200.0,
       "annual_div_source": "yahoo",
-      "per": 10.8,
-      "pbr": 0.48,
-      "ma25": 3375.8,
-      "ma75": 3463.5,
-      "deviation_ma25": -1.8,
-      "score": 36.9,
+      "per": 11.0,
+      "pbr": 0.49,
+      "ma25": 3369.0,
+      "ma75": 3458.2,
+      "deviation_ma25": -0.56,
+      "score": 36.4,
       "score_detail": {
         "yield": 10,
         "pbr": 10,
-        "per": 9.6,
-        "deviation": 7.3
+        "per": 9.5,
+        "deviation": 6.9
       },
       "error": null
     },
     {
       "code": "8593",
       "name": "三菱HCキャピタル",
-      "price": 1255.0,
-      "div_yield": 4.19,
+      "price": 1273.5,
+      "div_yield": 4.14,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 52.0,
       "annual_div_source": "yahoo",
-      "per": 18.3,
-      "pbr": 0.9,
-      "ma25": 1279.9,
-      "ma75": 1316.3,
-      "deviation_ma25": -1.95,
-      "score": 31.5,
+      "per": 18.6,
+      "pbr": 0.92,
+      "ma25": 1278.4,
+      "ma75": 1314.9,
+      "deviation_ma25": -0.38,
+      "score": 30.8,
       "score_detail": {
         "yield": 10,
-        "pbr": 8.4,
-        "per": 5.8,
-        "deviation": 7.3
+        "pbr": 8.3,
+        "per": 5.7,
+        "deviation": 6.8
       },
       "error": null
     },
     {
       "code": "8725",
       "name": "MS&ADインシュアランス",
-      "price": 5032.0,
-      "div_yield": 2.83,
+      "price": 5133.0,
+      "div_yield": 2.78,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 140.0,
       "annual_div_source": "yahoo",
-      "per": 11.1,
-      "pbr": 1.1,
-      "ma25": 5258.2,
-      "ma75": 5125.2,
-      "deviation_ma25": -4.3,
-      "score": 32.2,
+      "per": 11.3,
+      "pbr": 1.12,
+      "ma25": 5250.8,
+      "ma75": 5126.6,
+      "deviation_ma25": -2.24,
+      "score": 31.1,
       "score_detail": {
-        "yield": 7.1,
-        "pbr": 7.6,
-        "per": 9.4,
-        "deviation": 8.1
+        "yield": 6.9,
+        "pbr": 7.5,
+        "per": 9.3,
+        "deviation": 7.4
       },
       "error": null
     },
     {
       "code": "9069",
       "name": "センコーグループHD",
-      "price": 2110.0,
-      "div_yield": 2.85,
+      "price": 2098.0,
+      "div_yield": 2.84,
       "div_months": [
         3,
         9
@@ -572,14 +572,14 @@
       "annual_div_per_share": 60.0,
       "annual_div_source": "yahoo",
       "per": 10.7,
-      "pbr": 1.44,
-      "ma25": 2276.8,
-      "ma75": 2303.2,
-      "deviation_ma25": -7.33,
-      "score": 32.1,
+      "pbr": 1.43,
+      "ma25": 2259.8,
+      "ma75": 2301.6,
+      "deviation_ma25": -7.16,
+      "score": 32.2,
       "score_detail": {
         "yield": 7.1,
-        "pbr": 6.2,
+        "pbr": 6.3,
         "per": 9.7,
         "deviation": 9.1
       },
@@ -588,58 +588,58 @@
     {
       "code": "9364",
       "name": "上組",
-      "price": 4876.0,
-      "div_yield": 4.42,
+      "price": 4842.0,
+      "div_yield": 4.41,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 215.0,
       "annual_div_source": "yahoo",
-      "per": 16.0,
-      "pbr": 1.2,
-      "ma25": 4914.7,
-      "ma75": 4810.7,
-      "deviation_ma25": -0.79,
-      "score": 31.1,
+      "per": 15.9,
+      "pbr": 1.19,
+      "ma25": 4912.0,
+      "ma75": 4811.6,
+      "deviation_ma25": -1.42,
+      "score": 31.3,
       "score_detail": {
         "yield": 10,
         "pbr": 7.2,
         "per": 7.0,
-        "deviation": 6.9
+        "deviation": 7.1
       },
       "error": null
     },
     {
       "code": "9757",
       "name": "船井総研HD",
-      "price": 1146.0,
-      "div_yield": 4.24,
+      "price": 1158.0,
+      "div_yield": 4.19,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 48.0,
       "annual_div_source": "yahoo",
-      "per": 13.4,
-      "pbr": 3.79,
-      "ma25": 1170.8,
-      "ma75": 1184.1,
-      "deviation_ma25": -2.12,
-      "score": 25.7,
+      "per": 13.6,
+      "pbr": 3.83,
+      "ma25": 1168.9,
+      "ma75": 1183.8,
+      "deviation_ma25": -0.93,
+      "score": 25.2,
       "score_detail": {
         "yield": 10,
         "pbr": 0,
-        "per": 8.3,
-        "deviation": 7.4
+        "per": 8.2,
+        "deviation": 7.0
       },
       "error": null
     },
     {
       "code": "9769",
       "name": "学究社",
-      "price": 2364.0,
-      "div_yield": 5.53,
+      "price": 2365.0,
+      "div_yield": 5.5,
       "div_months": [
         3,
         9
@@ -648,9 +648,9 @@
       "annual_div_source": "yahoo",
       "per": 14.5,
       "pbr": 3.06,
-      "ma25": 2362.5,
-      "ma75": 2451.4,
-      "deviation_ma25": 0.06,
+      "ma25": 2360.6,
+      "ma75": 2448.7,
+      "deviation_ma25": 0.18,
       "score": 24.4,
       "score_detail": {
         "yield": 10,
@@ -663,7 +663,7 @@
     {
       "code": "9986",
       "name": "蔵王産業",
-      "price": 2315.0,
+      "price": 2323.0,
       "div_yield": 4.32,
       "div_months": [
         3,
@@ -672,66 +672,66 @@
       "annual_div_per_share": 100.0,
       "annual_div_source": "yahoo",
       "per": 16.8,
-      "pbr": 1.12,
-      "ma25": 2350.2,
-      "ma75": 2425.5,
-      "deviation_ma25": -1.5,
-      "score": 31.3,
+      "pbr": 1.13,
+      "ma25": 2346.1,
+      "ma75": 2423.9,
+      "deviation_ma25": -0.99,
+      "score": 31.1,
       "score_detail": {
         "yield": 10,
         "pbr": 7.5,
         "per": 6.6,
-        "deviation": 7.2
+        "deviation": 7.0
       },
       "error": null
     },
     {
       "code": "4633",
       "name": "サカタインクス",
-      "price": 2472.0,
-      "div_yield": 4.04,
+      "price": 2499.0,
+      "div_yield": 4.05,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 100.0,
       "annual_div_source": "yahoo",
-      "per": 10.4,
-      "pbr": 0.98,
-      "ma25": 2492.4,
-      "ma75": 2585.9,
-      "deviation_ma25": -0.82,
-      "score": 34.8,
+      "per": 10.5,
+      "pbr": 0.99,
+      "ma25": 2488.9,
+      "ma75": 2583.3,
+      "deviation_ma25": 0.4,
+      "score": 34.3,
       "score_detail": {
         "yield": 10,
-        "pbr": 8.1,
+        "pbr": 8.0,
         "per": 9.8,
-        "deviation": 6.9
+        "deviation": 6.5
       },
       "error": null
     },
     {
       "code": "9039",
       "name": "サカイ引越センター",
-      "price": 2995.0,
-      "div_yield": 5.87,
+      "price": 2972.0,
+      "div_yield": 5.81,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 174.0,
       "annual_div_source": "yahoo",
-      "per": 13.3,
-      "pbr": 1.19,
-      "ma25": 2998.2,
-      "ma75": 2995.4,
-      "deviation_ma25": -0.11,
-      "score": 32.2,
+      "per": 13.2,
+      "pbr": 1.18,
+      "ma25": 2994.1,
+      "ma75": 2995.5,
+      "deviation_ma25": -0.74,
+      "score": 32.6,
       "score_detail": {
         "yield": 10,
-        "pbr": 7.2,
-        "per": 8.3,
-        "deviation": 6.7
+        "pbr": 7.3,
+        "per": 8.4,
+        "deviation": 6.9
       },
       "error": null
     },
@@ -747,9 +747,9 @@
       "annual_div_source": "yahoo",
       "per": 18.3,
       "pbr": 1.34,
-      "ma25": 3337.0,
-      "ma75": 3286.2,
-      "deviation_ma25": -0.21,
+      "ma25": 3334.4,
+      "ma75": 3285.9,
+      "deviation_ma25": -0.13,
       "score": 27.3,
       "score_detail": {
         "yield": 8.2,
@@ -763,7 +763,7 @@
       "code": "3003",
       "name": "ヒューリック",
       "price": 1941.5,
-      "div_yield": 3.79,
+      "div_yield": 3.76,
       "div_months": [
         6,
         12
@@ -772,163 +772,163 @@
       "annual_div_source": "yahoo",
       "per": 12.0,
       "pbr": 1.55,
-      "ma25": 1958.2,
-      "ma75": 1829.2,
-      "deviation_ma25": -0.85,
-      "score": 31.3,
+      "ma25": 1956.3,
+      "ma75": 1831.2,
+      "deviation_ma25": -0.76,
+      "score": 31.1,
       "score_detail": {
-        "yield": 9.5,
+        "yield": 9.4,
         "pbr": 5.8,
         "per": 9.0,
-        "deviation": 7.0
+        "deviation": 6.9
       },
       "error": null
     },
     {
       "code": "3901",
       "name": "マークラインズ",
-      "price": 1423.0,
-      "div_yield": 3.71,
+      "price": 1433.0,
+      "div_yield": 3.65,
       "div_months": [
         12
       ],
       "annual_div_per_share": 52.0,
       "annual_div_source": "yahoo",
-      "per": 11.2,
-      "pbr": 2.67,
-      "ma25": 1436.7,
-      "ma75": 1482.4,
-      "deviation_ma25": -0.95,
-      "score": 27.0,
+      "per": 11.3,
+      "pbr": 2.68,
+      "ma25": 1435.1,
+      "ma75": 1480.7,
+      "deviation_ma25": -0.14,
+      "score": 26.4,
       "score_detail": {
-        "yield": 9.3,
+        "yield": 9.1,
         "pbr": 1.3,
-        "per": 9.4,
-        "deviation": 7.0
+        "per": 9.3,
+        "deviation": 6.7
       },
       "error": null
     },
     {
       "code": "4042",
       "name": "東ソー",
-      "price": 2528.5,
-      "div_yield": 3.99,
+      "price": 2550.5,
+      "div_yield": 3.95,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 100.0,
       "annual_div_source": "yahoo",
-      "per": 12.9,
-      "pbr": 0.91,
-      "ma25": 2478.8,
-      "ma75": 2538.3,
-      "deviation_ma25": 2.0,
-      "score": 33.0,
+      "per": 13.0,
+      "pbr": 0.92,
+      "ma25": 2479.6,
+      "ma75": 2537.5,
+      "deviation_ma25": 2.86,
+      "score": 32.4,
       "score_detail": {
-        "yield": 10.0,
-        "pbr": 8.4,
-        "per": 8.6,
-        "deviation": 6.0
+        "yield": 9.9,
+        "pbr": 8.3,
+        "per": 8.5,
+        "deviation": 5.7
       },
       "error": null
     },
     {
       "code": "4097",
       "name": "廣栄化学",
-      "price": 1299.0,
-      "div_yield": 3.11,
+      "price": 1292.0,
+      "div_yield": 3.08,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 40.0,
       "annual_div_source": "yahoo",
-      "per": 13.5,
+      "per": 13.3,
       "pbr": 0.82,
-      "ma25": 1272.1,
-      "ma75": 1223.8,
-      "deviation_ma25": 2.12,
-      "score": 30.7,
+      "ma25": 1274.2,
+      "ma75": 1225.1,
+      "deviation_ma25": 1.4,
+      "score": 30.9,
       "score_detail": {
-        "yield": 7.8,
+        "yield": 7.7,
         "pbr": 8.7,
-        "per": 8.2,
-        "deviation": 6.0
+        "per": 8.3,
+        "deviation": 6.2
       },
       "error": null
     },
     {
       "code": "4674",
       "name": "クレスコ",
-      "price": 1891.0,
-      "div_yield": 3.69,
+      "price": 1941.0,
+      "div_yield": 3.7,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 70.0,
       "annual_div_source": "yahoo",
-      "per": 14.4,
-      "pbr": 2.21,
-      "ma25": 1890.7,
-      "ma75": 1919.3,
-      "deviation_ma25": 0.01,
-      "score": 26.9,
+      "per": 14.8,
+      "pbr": 2.27,
+      "ma25": 1890.0,
+      "ma75": 1918.5,
+      "deviation_ma25": 2.7,
+      "score": 25.5,
       "score_detail": {
         "yield": 9.2,
-        "pbr": 3.2,
-        "per": 7.8,
-        "deviation": 6.7
+        "pbr": 2.9,
+        "per": 7.6,
+        "deviation": 5.8
       },
       "error": null
     },
     {
       "code": "4746",
       "name": "東計電算",
-      "price": 2002.0,
-      "div_yield": 2.45,
+      "price": 2044.0,
+      "div_yield": 2.46,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 49.2,
       "annual_div_source": "yahoo",
-      "per": 23.7,
-      "pbr": 2.5,
-      "ma25": 1849.4,
-      "ma75": 1878.5,
-      "deviation_ma25": 8.25,
-      "score": 15.2,
+      "per": 24.2,
+      "pbr": 2.55,
+      "ma25": 1859.2,
+      "ma75": 1883.0,
+      "deviation_ma25": 9.94,
+      "score": 14.3,
       "score_detail": {
-        "yield": 6.1,
-        "pbr": 2.0,
-        "per": 3.2,
-        "deviation": 3.9
+        "yield": 6.2,
+        "pbr": 1.8,
+        "per": 2.9,
+        "deviation": 3.4
       },
       "error": null
     },
     {
       "code": "4958",
       "name": "太陽化学",
-      "price": 3615.0,
-      "div_yield": 3.61,
+      "price": 3630.0,
+      "div_yield": 3.6,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 130.0,
       "annual_div_source": "yahoo",
-      "per": 19.0,
-      "pbr": 1.09,
-      "ma25": 3558.6,
-      "ma75": 3415.3,
-      "deviation_ma25": 1.58,
-      "score": 28.2,
+      "per": 19.1,
+      "pbr": 1.1,
+      "ma25": 3565.6,
+      "ma75": 3420.0,
+      "deviation_ma25": 1.81,
+      "score": 28.1,
       "score_detail": {
         "yield": 9.0,
         "pbr": 7.6,
-        "per": 5.5,
+        "per": 5.4,
         "deviation": 6.1
       },
       "error": null
@@ -936,25 +936,25 @@
     {
       "code": "6345",
       "name": "アイチ",
-      "price": 1289.0,
-      "div_yield": 4.94,
+      "price": 1297.0,
+      "div_yield": 4.89,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 63.0,
       "annual_div_source": "yahoo",
-      "per": 13.7,
-      "pbr": 1.11,
-      "ma25": 1279.6,
-      "ma75": 1359.3,
-      "deviation_ma25": 0.74,
-      "score": 32.2,
+      "per": 13.8,
+      "pbr": 1.12,
+      "ma25": 1279.5,
+      "ma75": 1357.6,
+      "deviation_ma25": 1.37,
+      "score": 31.8,
       "score_detail": {
         "yield": 10,
-        "pbr": 7.6,
-        "per": 8.2,
-        "deviation": 6.4
+        "pbr": 7.5,
+        "per": 8.1,
+        "deviation": 6.2
       },
       "error": null
     },
@@ -962,7 +962,7 @@
       "code": "7820",
       "name": "日本フラッシュ",
       "price": 593.0,
-      "div_yield": 6.14,
+      "div_yield": 6.07,
       "div_months": [
         3,
         9
@@ -971,73 +971,73 @@
       "annual_div_source": "yahoo",
       "per": 20.0,
       "pbr": 0.41,
-      "ma25": 597.4,
-      "ma75": 647.3,
-      "deviation_ma25": -0.73,
-      "score": 31.9,
+      "ma25": 595.6,
+      "ma75": 645.9,
+      "deviation_ma25": -0.43,
+      "score": 31.8,
       "score_detail": {
         "yield": 10,
         "pbr": 10,
         "per": 5.0,
-        "deviation": 6.9
+        "deviation": 6.8
       },
       "error": null
     },
     {
       "code": "9381",
       "name": "エーアイテイー",
-      "price": 2281.0,
-      "div_yield": 4.87,
+      "price": 2272.0,
+      "div_yield": 4.82,
       "div_months": [
         2,
         8
       ],
       "annual_div_per_share": 110.0,
       "annual_div_source": "yahoo",
-      "per": 17.1,
-      "pbr": 2.53,
-      "ma25": 2232.2,
-      "ma75": 2259.4,
-      "deviation_ma25": 2.18,
-      "score": 24.2,
+      "per": 17.0,
+      "pbr": 2.52,
+      "ma25": 2232.0,
+      "ma75": 2258.5,
+      "deviation_ma25": 1.79,
+      "score": 24.5,
       "score_detail": {
         "yield": 10,
         "pbr": 1.9,
-        "per": 6.4,
-        "deviation": 5.9
+        "per": 6.5,
+        "deviation": 6.1
       },
       "error": null
     },
     {
       "code": "5108",
       "name": "ブリヂストン",
-      "price": 4315.0,
-      "div_yield": 3.03,
+      "price": 4341.0,
+      "div_yield": 3.01,
       "div_months": [
         6,
         12
       ],
       "annual_div_per_share": 130.0,
       "annual_div_source": "yahoo",
-      "per": 19.4,
-      "pbr": 1.45,
-      "ma25": 4351.1,
-      "ma75": 4085.6,
-      "deviation_ma25": -0.83,
-      "score": 26.0,
+      "per": 19.6,
+      "pbr": 1.46,
+      "ma25": 4348.7,
+      "ma75": 4088.6,
+      "deviation_ma25": -0.18,
+      "score": 25.6,
       "score_detail": {
-        "yield": 7.6,
+        "yield": 7.5,
         "pbr": 6.2,
-        "per": 5.3,
-        "deviation": 6.9
+        "per": 5.2,
+        "deviation": 6.7
       },
       "error": null
     },
     {
       "code": "9989",
       "name": "サンドラッグ",
-      "price": 4047.0,
-      "div_yield": 3.27,
+      "price": 4028.0,
+      "div_yield": 3.26,
       "div_months": [
         3,
         9
@@ -1045,41 +1045,41 @@
       "annual_div_per_share": 132.0,
       "annual_div_source": "yahoo",
       "per": 15.0,
-      "pbr": 1.61,
-      "ma25": 4103.6,
-      "ma75": 3793.2,
-      "deviation_ma25": -1.38,
-      "score": 28.4,
+      "pbr": 1.6,
+      "ma25": 4107.8,
+      "ma75": 3797.9,
+      "deviation_ma25": -1.94,
+      "score": 28.5,
       "score_detail": {
-        "yield": 8.2,
+        "yield": 8.1,
         "pbr": 5.6,
         "per": 7.5,
-        "deviation": 7.1
+        "deviation": 7.3
       },
       "error": null
     },
     {
       "code": "4206",
       "name": "アイカ工業",
-      "price": 4057.0,
-      "div_yield": 3.54,
+      "price": 3965.0,
+      "div_yield": 3.55,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 144.0,
       "annual_div_source": "yahoo",
-      "per": 14.3,
-      "pbr": 1.29,
-      "ma25": 4096.8,
-      "ma75": 4193.1,
-      "deviation_ma25": -0.97,
-      "score": 30.4,
+      "per": 14.1,
+      "pbr": 1.26,
+      "ma25": 4091.7,
+      "ma75": 4192.1,
+      "deviation_ma25": -3.1,
+      "score": 31.6,
       "score_detail": {
-        "yield": 8.8,
-        "pbr": 6.8,
-        "per": 7.8,
-        "deviation": 7.0
+        "yield": 8.9,
+        "pbr": 7.0,
+        "per": 8.0,
+        "deviation": 7.7
       },
       "error": null
     },
@@ -1096,9 +1096,9 @@
       "annual_div_source": "yahoo",
       "per": 10.7,
       "pbr": 1.09,
-      "ma25": 3784.2,
-      "ma75": 3938.1,
-      "deviation_ma25": -1.96,
+      "ma25": 3781.2,
+      "ma75": 3932.5,
+      "deviation_ma25": -1.88,
       "score": 33.4,
       "score_detail": {
         "yield": 8.8,
@@ -1111,33 +1111,33 @@
     {
       "code": "4290",
       "name": "プレステージ・インターナショナル",
-      "price": 631.0,
-      "div_yield": 4.47,
+      "price": 639.0,
+      "div_yield": 4.44,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 28.0,
       "annual_div_source": "yahoo",
-      "per": 14.1,
-      "pbr": 1.61,
-      "ma25": 631.4,
-      "ma75": 665.3,
-      "deviation_ma25": -0.07,
-      "score": 30.3,
+      "per": 14.3,
+      "pbr": 1.63,
+      "ma25": 630.7,
+      "ma75": 664.3,
+      "deviation_ma25": 1.32,
+      "score": 29.5,
       "score_detail": {
         "yield": 10,
-        "pbr": 5.6,
-        "per": 8.0,
-        "deviation": 6.7
+        "pbr": 5.5,
+        "per": 7.8,
+        "deviation": 6.2
       },
       "error": null
     },
     {
       "code": "9310",
       "name": "日本トランスシティ",
-      "price": 1242.0,
-      "div_yield": 3.75,
+      "price": 1237.0,
+      "div_yield": 3.7,
       "div_months": [
         3,
         9
@@ -1146,23 +1146,23 @@
       "annual_div_source": "yahoo",
       "per": 11.1,
       "pbr": 0.71,
-      "ma25": 1258.9,
-      "ma75": 1340.6,
-      "deviation_ma25": -1.34,
-      "score": 35.1,
+      "ma25": 1255.3,
+      "ma75": 1338.4,
+      "deviation_ma25": -1.46,
+      "score": 35.0,
       "score_detail": {
-        "yield": 9.4,
+        "yield": 9.2,
         "pbr": 9.2,
         "per": 9.4,
-        "deviation": 7.1
+        "deviation": 7.2
       },
       "error": null
     },
     {
       "code": "3844",
       "name": "コムチュア",
-      "price": 1270.0,
-      "div_yield": 4.12,
+      "price": 1290.0,
+      "div_yield": 4.09,
       "div_months": [
         3,
         6,
@@ -1171,99 +1171,99 @@
       ],
       "annual_div_per_share": 52.0,
       "annual_div_source": "yahoo",
-      "per": 17.8,
-      "pbr": 2.05,
-      "ma25": 1256.4,
-      "ma75": 1275.6,
-      "deviation_ma25": 1.09,
-      "score": 26.2,
+      "per": 18.1,
+      "pbr": 2.08,
+      "ma25": 1258.2,
+      "ma75": 1274.7,
+      "deviation_ma25": 2.52,
+      "score": 25.4,
       "score_detail": {
         "yield": 10,
-        "pbr": 3.8,
-        "per": 6.1,
-        "deviation": 6.3
+        "pbr": 3.7,
+        "per": 5.9,
+        "deviation": 5.8
       },
       "error": null
     },
     {
       "code": "3371",
       "name": "ソフトクリエイトHD",
-      "price": 2227.0,
-      "div_yield": 1.56,
+      "price": 2282.0,
+      "div_yield": 1.62,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 36.0,
       "annual_div_source": "yahoo",
-      "per": 13.2,
-      "pbr": 2.09,
-      "ma25": 2108.2,
-      "ma75": 2120.7,
-      "deviation_ma25": 5.63,
-      "score": 20.7,
+      "per": 13.6,
+      "pbr": 2.14,
+      "ma25": 2117.5,
+      "ma75": 2122.5,
+      "deviation_ma25": 7.77,
+      "score": 19.8,
       "score_detail": {
-        "yield": 3.9,
-        "pbr": 3.6,
-        "per": 8.4,
-        "deviation": 4.8
+        "yield": 4.1,
+        "pbr": 3.4,
+        "per": 8.2,
+        "deviation": 4.1
       },
       "error": null
     },
     {
       "code": "9928",
       "name": "ミロク情報サービス",
-      "price": 1972.0,
-      "div_yield": 3.28,
+      "price": 2007.0,
+      "div_yield": 3.3,
       "div_months": [
         3
       ],
       "annual_div_per_share": 65.0,
       "annual_div_source": "yahoo",
-      "per": 11.6,
-      "pbr": 1.74,
-      "ma25": 2104.1,
-      "ma75": 2133.1,
-      "deviation_ma25": -6.28,
-      "score": 31.2,
+      "per": 11.8,
+      "pbr": 1.77,
+      "ma25": 2092.9,
+      "ma75": 2132.3,
+      "deviation_ma25": -4.1,
+      "score": 30.2,
       "score_detail": {
         "yield": 8.2,
-        "pbr": 5.0,
-        "per": 9.2,
-        "deviation": 8.8
+        "pbr": 4.9,
+        "per": 9.1,
+        "deviation": 8.0
       },
       "error": null
     },
     {
       "code": "2815",
       "name": "アリアケジャパン",
-      "price": 5290.0,
-      "div_yield": 4.58,
+      "price": 5250.0,
+      "div_yield": 4.54,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 240.0,
       "annual_div_source": "yahoo",
-      "per": 18.1,
-      "pbr": 1.26,
-      "ma25": 5286.0,
-      "ma75": 5235.5,
-      "deviation_ma25": 0.08,
-      "score": 29.5,
+      "per": 18.0,
+      "pbr": 1.25,
+      "ma25": 5284.0,
+      "ma75": 5233.1,
+      "deviation_ma25": -0.64,
+      "score": 29.9,
       "score_detail": {
         "yield": 10,
         "pbr": 7.0,
-        "per": 5.9,
-        "deviation": 6.6
+        "per": 6.0,
+        "deviation": 6.9
       },
       "error": null
     },
     {
       "code": "4362",
       "name": "日本精化",
-      "price": 2484.0,
-      "div_yield": 4.11,
+      "price": 2483.0,
+      "div_yield": 4.15,
       "div_months": [
         3,
         9
@@ -1272,9 +1272,9 @@
       "annual_div_source": "yahoo",
       "per": 11.9,
       "pbr": 1.03,
-      "ma25": 2446.3,
-      "ma75": 2584.9,
-      "deviation_ma25": 1.54,
+      "ma25": 2445.0,
+      "ma75": 2582.3,
+      "deviation_ma25": 1.55,
       "score": 33.2,
       "score_detail": {
         "yield": 10,
@@ -1287,32 +1287,32 @@
     {
       "code": "9682",
       "name": "ＤＴＳ",
-      "price": 1203.0,
-      "div_yield": 3.09,
+      "price": 1215.0,
+      "div_yield": 3.08,
       "div_months": [
         3,
         9
       ],
       "annual_div_per_share": 37.0,
       "annual_div_source": "yahoo",
-      "per": 16.5,
-      "pbr": 3.05,
-      "ma25": 1188.1,
-      "ma75": 1156.2,
-      "deviation_ma25": 1.26,
-      "score": 20.7,
+      "per": 16.7,
+      "pbr": 3.08,
+      "ma25": 1189.2,
+      "ma75": 1157.3,
+      "deviation_ma25": 2.17,
+      "score": 20.3,
       "score_detail": {
         "yield": 7.7,
         "pbr": 0,
-        "per": 6.8,
-        "deviation": 6.2
+        "per": 6.7,
+        "deviation": 5.9
       },
       "error": null
     },
     {
       "code": "2502",
       "name": "アサヒグループＨＤ",
-      "price": 1791.5,
+      "price": 1778.5,
       "div_yield": 3.46,
       "div_months": [
         6,
@@ -1320,17 +1320,17 @@
       ],
       "annual_div_per_share": 62.0,
       "annual_div_source": "yahoo",
-      "per": 14.7,
-      "pbr": 0.85,
-      "ma25": 1805.6,
-      "ma75": 1696.2,
-      "deviation_ma25": -0.78,
-      "score": 31.9,
+      "per": 14.6,
+      "pbr": 0.84,
+      "ma25": 1804.5,
+      "ma75": 1697.6,
+      "deviation_ma25": -1.44,
+      "score": 32.1,
       "score_detail": {
         "yield": 8.7,
         "pbr": 8.6,
         "per": 7.7,
-        "deviation": 6.9
+        "deviation": 7.1
       },
       "error": null
     }
