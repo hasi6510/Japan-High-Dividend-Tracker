@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 18:10",
-  "updated_at_iso": "2026-12-24T18:10:29.079971+09:00",
+  "updated_at": "2026-12-24 23:15",
+  "updated_at_iso": "2026-12-24T23:15:23.117255+09:00",
   "market": {
-    "vix": 15.6,
+    "vix": 15.45,
     "nikkei_vi": null,
     "nikkei225": 60615.0,
     "nikkei225_change_pct": 0.7
@@ -271,7 +271,7 @@
       ],
       "annual_div_per_share": 38.3,
       "annual_div_source": "yahoo",
-      "per": 13.6,
+      "per": 13.7,
       "pbr": 2.53,
       "ma25": 883.0,
       "ma75": 879.6,
